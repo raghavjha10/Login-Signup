@@ -1,0 +1,270 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* Navbar */
+
+.navbar{
+    position:fixed;
+    top:0;
+    left:0;
+
+    width:100%;
+    height:80px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:0 70px;
+
+    background:rgba(15,23,42,.75);
+    backdrop-filter:blur(18px);
+
+    border-bottom:1px solid rgba(255,255,255,.1);
+
+    z-index:999;
+}
+
+/* Logo */
+
+.logo{
+    font-size:34px;
+    font-weight:700;
+    color:#fff;
+    cursor:pointer;
+    letter-spacing:1px;
+    transition:.3s;
+}
+
+.logo:hover{
+    color:#38bdf8;
+}
+
+/* Navigation */
+
+.nav-links{
+    display:flex;
+    align-items:center;
+    gap:30px;
+}
+
+/* Links */
+
+.nav-links a{
+
+    position:relative;
+
+    text-decoration:none;
+
+    color:white;
+
+    font-size:17px;
+
+    font-weight:500;
+
+    transition:.3s;
+
+}
+
+/* Underline Animation */
+
+.nav-links a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-6px;
+
+    width:0;
+
+    height:3px;
+
+    background:#38bdf8;
+
+    border-radius:20px;
+
+    transition:.3s;
+
+}
+
+.nav-links a:hover::after{
+
+    width:100%;
+
+}
+
+.nav-links a:hover{
+
+    color:#38bdf8;
+
+}
+
+/* Active Link */
+
+.active{
+
+    color:#38bdf8 !important;
+
+}
+
+.active::after{
+
+    width:100% !important;
+
+}
+
+/* Login Button */
+
+.login-btn-nav{
+
+    padding:10px 22px;
+
+    border:2px solid #38bdf8;
+
+    border-radius:10px;
+
+    color:#38bdf8;
+
+    transition:.3s;
+
+}
+
+.login-btn-nav:hover{
+
+    background:#38bdf8;
+
+    color:white !important;
+
+}
+
+/* Register Button */
+
+.signup-btn-nav{
+
+    padding:10px 22px;
+
+    background:#2563eb;
+
+    border-radius:10px;
+
+    color:white !important;
+
+    transition:.3s;
+
+}
+
+.signup-btn-nav:hover{
+
+    background:#1d4ed8;
+
+    transform:translateY(-2px);
+
+}
+
+/* Logout Button */
+
+.nav-links button{
+
+    padding:10px 22px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#ef4444;
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:500;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.nav-links button:hover{
+
+    background:#dc2626;
+
+    transform:translateY(-2px);
+
+}
+
+/* Mobile */
+
+@media(max-width:900px){
+
+.navbar{
+
+padding:0 25px;
+
+}
+
+.logo{
+
+font-size:28px;
+
+}
+
+.nav-links{
+
+gap:15px;
+
+}
+
+.nav-links a{
+
+font-size:15px;
+
+}
+
+.login-btn-nav,
+
+.signup-btn-nav,
+
+.nav-links button{
+
+padding:8px 15px;
+
+font-size:14px;
+
+}
+
+}
+
+@media(max-width:650px){
+
+.navbar{
+
+flex-direction:column;
+
+height:auto;
+
+padding:15px;
+
+}
+
+.nav-links{
+
+margin-top:15px;
+
+flex-wrap:wrap;
+
+justify-content:center;
+
+}
+
+}
